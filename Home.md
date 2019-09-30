@@ -1,1 +1,1 @@
-Welcome to the nginx-rtmp-module wiki!
+Welcome to the Uiza nginx-rtmp-module wiki!
