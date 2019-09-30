@@ -113,6 +113,8 @@ Table of Contents
 * [Statistics](#statistics)
     * [rtmp_stat](#rtmp_stat)
     * [rtmp_stat_stylesheet](#rtmp_stat_stylesheet)
+    * [rtmp_stat_display_format](#rtmp_stat_display_format)
+    * [rtmp_stat_prometheus_sizes] (#rtmp_stat_prometheus_sizes)
 * [Multi-worker live streaming](#multi-worker-live-streaming)
     * [rtmp_auto_push](#rtmp_auto_push)
     * [rtmp_auto_push_reconnect](#rtmp_auto_push_reconnect)
@@ -1562,6 +1564,18 @@ Context: http, server, location
 
 Adds XML stylesheet reference to statistics XML to make it viewable
 in browser. See rtmp_stat description and example for more information.
+
+#### rtmp_stat_display_format
+Systax: `rtmp_stat_display_format xml/prometheus`
+Context: http, server, localtion
+
+Use XML/Prometheus format for stat response
+Default: xml
+
+### rtmp_stat_prometheus_sizes
+Systax: `rtmp_stat_prometheus_sizes 32000`
+Context: http,server,location
+Set buffer size for stat response. Default: 32000 byte.
 
 ## Multi-worker live streaming
 
