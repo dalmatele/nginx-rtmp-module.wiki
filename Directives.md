@@ -114,7 +114,7 @@ Table of Contents
     * [rtmp_stat](#rtmp_stat)
     * [rtmp_stat_stylesheet](#rtmp_stat_stylesheet)
     * [rtmp_stat_display_format](#rtmp_stat_display_format)
-    * [rtmp_stat_prometheus_sizes] (#rtmp_stat_prometheus_sizes)
+    * [rtmp_stat_prometheus_sizes](#rtmp_stat_prometheus_sizes)
 * [Multi-worker live streaming](#multi-worker-live-streaming)
     * [rtmp_auto_push](#rtmp_auto_push)
     * [rtmp_auto_push_reconnect](#rtmp_auto_push_reconnect)
