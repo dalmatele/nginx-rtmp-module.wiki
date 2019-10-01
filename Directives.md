@@ -98,6 +98,7 @@ Table of Contents
     * [hls_key_path](#hls_key_path)
     * [hls_key_url](#hls_key_url)
     * [hls_fragments_per_key](#hls_fragments_per_key)
+    * [hide_stream_key](#hide_stream_key)
 * [MPEG-DASH](#mpeg-dash)
     * [dash](#dash)
     * [dash_path](#dash_path)
@@ -1405,6 +1406,15 @@ and all fragments within the session are encrypted with this key.
 Default is zero.
 
     hls_fragments_per_key 10;
+
+#### hide_stream_key
+Syntax: `hide_stream_key value`
+Context: rtmp, server, application
+On/Off hide_stream_key feature. When this option is on, we can use on_publish to generate hide_key. This hide key will be use to viewer instead using streamkey directly. 
+When On, if on_publish does not return any hide_key, hls will be stopped with no hide key reason.
+How on_publish return hide_key?
+`123_abc`
+Default is off.
 
 ## MPEG-DASH
 
