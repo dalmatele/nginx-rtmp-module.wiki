@@ -106,6 +106,13 @@ Table of Contents
     * [dash_playlist_length](#dash_playlist_length)
     * [dash_nested](#dash_nested)
     * [dash_cleanup](#dash_cleanup)
+* [fMP4](#fragment_mp4)
+    * [fragmented_mp4](#fragmented_mp4)
+    * [fmp4_path](#fmp4_path)
+    * [fmp4_nested](#fmp4_path)
+    * [fmp4_fragment](#fmp4_fragment)
+    * [fmp4_playlist_length](#fmp4_playlist_length)
+    * [fmp4_fragment_naming](#fmp4_fragment_naming)
 * [Access log](#access-log)
     * [access_log](#access_log)
     * [log_format](#log_format)
@@ -1490,6 +1497,69 @@ MPEG-DASH fragments and manifests from MPEG-DASH directory.
 Init fragments are deleted after stream manifest is deleted.
 
     dash_cleanup off;
+    
+## fMP4 (Beta version)
+
+#### fragmented_mp4
+
+Syntax: `fragmented_mp4 on|of`
+
+Context: rtmp, server, appliaction
+
+Enable fragmented mp4 function.
+
+Default: off
+
+#### fmp4_path
+
+Syntax: `fmp4_path path`
+
+Context: rtmp, server, application
+
+Sets fMP4 playlist and fragment directory. If the directory does not exist it will be created.
+
+#### fmp4_nested
+
+Syntax: `fmp4_nested on|off`
+
+Context: rtmp, server, application
+
+Toggles fMP4 nested mode. In this mode a subdirectory of fmp4_path is created for each stream. Playlist and fragments are created in that subdirectory. Default is off
+
+`fmp4_nested on;`
+
+#### fmp4_fragment
+
+Syntax: `fmp4_fragment time`
+
+Context: rtmp, server, application
+
+Sets fMP4 fragment length. Default to 5 seconds.
+
+#### fmp4_playlist_length
+
+Syntax: `fmp4_playlist_length time`
+
+Context: rtmp, server, application
+
+Sets fMP4 playlist length. Default to 30 seconds.
+
+`fmp4_playlist_length 10m;`
+
+#### fmp4_fragment_naming
+
+Syntax: `fmp4_fragment_naming sequential|timestamp|system`
+
+Sets fragment naming mode.
+
+* sequential - use increasing integers.
+* timestamp - use stream timestamp
+* system - use system time
+
+Default is sequential.
+
+`fmp4_fragment_naming system;`
+    
 
 ## Access log
 
