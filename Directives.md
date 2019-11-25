@@ -113,6 +113,18 @@ Table of Contents
     * [fmp4_fragment](#fmp4_fragment)
     * [fmp4_playlist_length](#fmp4_playlist_length)
     * [fmp4_fragment_naming](#fmp4_fragment_naming)
+* [transcode](#transcode)
+    * [transcode](#transcode)
+    * [transcode_path](#transcode_path)
+    * [transcode_nested](#transcode_nested)
+    * [transcode_fragment](#transcode_fragment)
+    * [transcode_playlist](#transcode_playlist)
+    * [transcode_format](#transcode_format)
+    * [transcode_fragment_naming](#transcode_fragment_naming)
+    * [transcode_cleanup](#transcode_cleanup)
+    * [transcode_dvr](#transcode_dvr)
+    * [transcode_dvr_path](#transcode_dvr_path)
+    * [transcode_hide_stream_key](#transcode_hide_stream_key)
 * [Access log](#access-log)
     * [access_log](#access_log)
     * [log_format](#log_format)
@@ -1550,6 +1562,8 @@ Sets fMP4 playlist length. Default to 30 seconds.
 
 Syntax: `fmp4_fragment_naming sequential|timestamp|system`
 
+Context: rtmp, server, application
+
 Sets fragment naming mode.
 
 * sequential - use increasing integers.
@@ -1560,6 +1574,81 @@ Default is sequential.
 
 `fmp4_fragment_naming system;`
     
+## Transcode
+
+### transcode
+
+Syntax: `transcode on|off`
+
+Context: rtmp, server, application
+Enable/Disable transcode feature
+
+Default is off
+
+### transcode_path
+Syntax: `transcode_path path`
+
+Context: rtmp, server, application
+Where to save transcode data.
+
+### transcode_nested
+Syntax: `transcode_nested on|off`
+Context: rtmp, server, application
+
+Toggles Transcode nested mode. In this mode a subdirectory of `transcode_path` is created for each stream. Playlist and fragments are created in that subdirectory. Default is off.
+
+### transcode_fragment
+Syntax: `transcode_fragment time`
+Context: rtmp, server, application
+
+Sets Transcode fragment length. Defaults to 5 seconds.
+
+### transcode_playlist
+Syntax: `transcode_playlist time`
+Context: rtmp, server, application
+
+Sets Transcode playlist length. Defaults to 30 seconds.
+
+### transcode_format
+Syntax: `transcode_format fmp4|dash|hls`
+Context: rtmp, server, application
+
+Set output format for transcode. Default is `fmp4`
+
+### transcode_fragment_naming
+Syntax: `transcode_fragment_naming timestamp` 
+Context: rtmp, server, application
+
+Sets fragment naming mode.
+* sequential - use increasing integers
+* timestamp - use stream timestamp
+* system - use system time
+Default is sequential.
+
+### transcode_cleanup
+Syntax: `transcode_cleanup on|off`
+Context: rtmp, server, application
+
+Toggles Transcode cleanup. By default the feature is on. In this mode nginx cache manager process removes old Transcode fragments and playlists from Transcode directory.
+
+### transcode_dvr
+Syntax: `transcode_dvr on|off`
+Context: rtmp, server, application
+
+Toggles DVR feature. Default is off.
+
+### transcode_dvr_path
+Syntax: `transcode_dvr_path on|off`
+Context: rtmp, server, application
+
+Set directory to save dvr file. 
+Default is off.
+
+### transcode_hide_stream_key
+Syntax: `transcode_hide_stream_key on|off`
+Context: rtmp, server, application
+
+Toggles hide stream key feature. If `on`, playback link is not the same with push link. 
 
 ## Access log
 
