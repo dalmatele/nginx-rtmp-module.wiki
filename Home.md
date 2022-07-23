@@ -7,6 +7,4 @@ Uiza, now, modified it for appropriating with our requirements.
 
 We publish this opensource repo with hoping that opensource community can continue improving it.
 
-Please email me <ducla@uiza.io> to contribute or any pull requests.
-
-Homepage: [Uiza Homepage](https://uiza.io)
+Please email me <ducla@outlook.com> to contribute or any pull requests.
