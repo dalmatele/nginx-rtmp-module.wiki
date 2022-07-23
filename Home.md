@@ -1,4 +1,4 @@
-Welcome to the Uiza nginx-rtmp-module wiki!
+Welcome to the nginx-rtmp-module wiki!
 =========
 
 This module is forked from [nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module).
